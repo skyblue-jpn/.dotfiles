@@ -1,2 +1,3 @@
 [dotfiles]
 "~/.Rprofile" = { source = "../common/.Rprofile" }
+"~/.config/fnox/config.toml" = { source = "../common/.config/fnox/config.toml" }

@@ -1,0 +1,8 @@
+default_provider = "bitwarden"
+
+[providers.bitwarden]
+type = "bitwarden"
+
+[secrets]
+BW_CLIENTID = { provider = "bitwarden", value = "BitwardenAPI/username" }
+BW_CLIENTSECRET = { provider = "bitwarden", value = "BitwardenAPI/password" }
