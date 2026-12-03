@@ -9,6 +9,7 @@
 "npm:bash-language-server" = "latest"
 "npm:vscode-langservers-extracted" = "latest"
 "npm:yaml-language-server" = "latest"
+age = "latest"
 ast-grep = "latest"
 bat = "latest"
 biome = "latest"
