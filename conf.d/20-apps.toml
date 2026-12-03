@@ -12,6 +12,7 @@
 ast-grep = "latest"
 bat = "latest"
 biome = "latest"
+bitwarden = "latest"
 bottom = "latest"
 cargo-binstall = "latest"
 eza = "latest"
