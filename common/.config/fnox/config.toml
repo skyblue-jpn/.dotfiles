@@ -1,8 +1,15 @@
-default_provider = "bitwarden"
-
-[providers.bitwarden]
+[providers.bw-personal]
 type = "bitwarden"
+profile = "Personal"
 
-[secrets]
-BW_CLIENTID = { provider = "bitwarden", value = "BitwardenAPI/username" }
-BW_CLIENTSECRET = { provider = "bitwarden", value = "BitwardenAPI/password" }
+[providers.bw-work]
+type = "bitwarden"
+profile = "Work"
+
+[profiles.personal.secrets]
+BW_CLIENTID = { provider = "bw-personal", value = "BitwardenAPI/username" }
+BW_CLIENTSECRET = { provider = "bw-personal", value = "BitwardenAPI/password" }
+
+[profiles.work.secrets]
+BW_CLIENTID = { provider = "bw-work", value = "BitwardenAPI/username" }
+BW_CLIENTSECRET = { provider = "bw-work", value = "BitwardenAPI/password" }

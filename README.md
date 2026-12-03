@@ -110,6 +110,7 @@ flowchart LR
    # Example: Arch-based WSL with Tokyo Night theme
    work-arch-wsl = ["distro-cachyos", "theme-tokyonight", "role-wsl", "work-arch-wsl"]
    ```
+
 3. Add a `setup_distro_<name>()` function and menu entry in [`install.sh`](install.sh).
 
 ---

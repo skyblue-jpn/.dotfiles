@@ -2,6 +2,7 @@
 # insert blocks in $PROFILE (activate mise first before sourcing sync and prompt tools)
 "~/Documents/PowerShell/Microsoft.PowerShell_profile.ps1/activate" = { block = "(&mise activate pwsh) | Out-String | Invoke-Expression" }
 "~/Documents/PowerShell/Microsoft.PowerShell_profile.ps1/sync" = { block = '. "$HOME\Documents\PowerShell\sync.ps1"' }
+"~/Documents/PowerShell/Microsoft.PowerShell_profile.ps1/fnox" = { block = "(&fnox activate pwsh) | Out-String | Invoke-Expression" }
 "~/Documents/PowerShell/Microsoft.PowerShell_profile.ps1/starship" = { block = "Invoke-Expression (&starship init powershell)" }
 "~/Documents/PowerShell/Microsoft.PowerShell_profile.ps1/zoxide" = { block = "Invoke-Expression (& { (zoxide init powershell | Out-String) })" }
 

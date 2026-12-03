@@ -1,6 +1,7 @@
 [dotfiles]
 "~/.bashrc/activate" = { block = 'eval "$(mise activate bash)"' }
 "~/.bashrc/batman" = { block = 'eval "$(batman --export-env)"' }
+"~/.bashrc/fnox" = { block = 'eval "$(fnox activate bash)"' }
 "~/.bashrc/fzf" = { block = 'eval "$(fzf --bash)"' }
 "~/.bashrc/pay-respects" = { block = 'eval "$(pay-respects bash)"' }
 "~/.bashrc/starship" = { block = 'eval "$(starship init bash)"' }
@@ -14,6 +15,7 @@
   end
   ''' }
 "~/.config/fish/config.fish/batman" = { block = "status is-interactive; and batman --export-env | source" }
+"~/.config/fish/config.fish/fnox" = { block = "status is-interactive; and fnox activate fish | source" }
 "~/.config/fish/config.fish/fzf" = { block = "status is-interactive; and fzf --fish | source" }
 "~/.config/fish/config.fish/pay-respects" = { block = "status is-interactive; and pay-respects fish | source" }
 "~/.config/fish/config.fish/pez" = { block = "status is-interactive; and pez activate fish | source" }
@@ -28,6 +30,7 @@
 "~/.config/powershell/functions" = { source = "../common/.config/powershell/functions" }
 "~/.config/powershell/Microsoft.PowerShell_profile.ps1/activate" = { block = "(&mise activate pwsh) | Out-String | Invoke-Expression" }
 "~/.config/powershell/Microsoft.PowerShell_profile.ps1/sync" = { block = '. "~/.config/powershell/sync.ps1"' }
+"~/.config/powershell/Microsoft.PowerShell_profile.ps1/fnox" = { block = "(&fnox activate pwsh) | Out-String | Invoke-Expression" }
 "~/.config/powershell/Microsoft.PowerShell_profile.ps1/starship" = { block = "Invoke-Expression (&starship init powershell)" }
 "~/.config/powershell/Microsoft.PowerShell_profile.ps1/zoxide" = { block = "Invoke-Expression (& { (zoxide init powershell | Out-String) })" }
 "~/.config/topgrade.toml" = { source = "../common/.config/topgrade.toml" }

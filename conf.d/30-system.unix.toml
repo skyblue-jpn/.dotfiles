@@ -21,3 +21,9 @@ cat = "bat"
 fzf = "fzf --preview 'bat --color=always {}' --preview-window '~3'"
 
 pandocpdf = "pandoc -V documentclass=ltjarticle --pdf-engine=lualatex -t pdf"
+
+bw-personal = 'env BITWARDENCLI_APPDATA_DIR="$HOME/.config/Bitwarden CLI Personal" bw'
+bw-work = 'env BITWARDENCLI_APPDATA_DIR="$HOME/.config/Bitwarden CLI Work" bw'
+
+fnox-work = 'export FNOX_PROFILE=work && export BW_SESSION="$(bw-work unlock --raw)"'
+fnox-personal = 'export FNOX_PROFILE=personal && export BW_SESSION="$(bw-personal unlock --raw)"'
