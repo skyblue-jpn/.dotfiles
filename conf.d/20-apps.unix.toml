@@ -1,6 +1,5 @@
 [tools]
 "cargo:dua-cli" = "latest"
-"cargo:skyblue-jpn/pubkeyimporter" = "latest"
 "cargo:pez" = "latest"
 "cargo:tex-fmt" = "latest"
 "npm:live-server" = "latest"
