@@ -8,12 +8,12 @@
     "dankKDEConnect": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankKDEConnect",
-      "commit": "a486ffcf15f81d578710fae31d6129b3a210d3f5"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "dankNotepadModule": {
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankNotepadModule",
-      "commit": "a486ffcf15f81d578710fae31d6129b3a210d3f5"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "fcitx5Indicator": {
       "repo": "https://github.com/Nixie24/dux-plugin-fcitx5-indicator",
