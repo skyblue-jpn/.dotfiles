@@ -39,7 +39,7 @@
   "clipboardEnterToPaste": true,
   "clipboardRememberTypeFilter": false,
   "clipboardUseOverlayLayer": true,
-  "configVersion": 47,
+  "configVersion": 49,
   "controlCenterWidgets": [
     {
       "enabled": true,
@@ -237,12 +237,6 @@
     },
     "clock": {
       "seconds": true
-    },
-    "disk": {
-      "io": true
-    },
-    "memory": {
-      "swap": true
     },
     "weather": {
       "city": true,
@@ -676,8 +670,32 @@
           "id": "catWidget",
           "enabled": true
         },
-        "cpuUsage",
-        "memUsage",
+        {
+          "enabled": true,
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ]
+            }
+          ]
+        },
+        {
+          "enabled": true,
+          "id": "sysmon",
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
+        },
         {
           "id": "notificationButton",
           "enabled": false
@@ -880,5 +898,6 @@
   "niriOverviewLauncherStyle": "full",
   "launcherEnterAction": "launch",
   "displayProfileAutoSelect": true,
-  "displaySnapToEdge": true
+  "displaySnapToEdge": true,
+  "bluetoothMprisEnabled": true
 }
