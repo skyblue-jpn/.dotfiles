@@ -21,8 +21,10 @@ mise = { ppa = "jdxcode/mise" }
 "apt:miktex" = "latest"
 "apt:poppler-utils" = "latest"
 "apt:tk" = "latest"
+"apt:unzip" = "latest"
 "apt:vim" = "latest"
 "apt:zathura" = "latest"
+"apt:zip" = "latest"
 
 [tools]
 "fastfetch" = "latest"
